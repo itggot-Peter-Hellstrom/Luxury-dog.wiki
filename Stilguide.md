@@ -30,3 +30,8 @@ Valfri font som är tydlig.
 Footer:
 Footer ska vara svart. Endast finnas på de sider utan försäljning av varor.
 Bilder:
+Bilder på varor
+  border-style: solid;
+    border-width: 2px;
+    width:220px;
+    height:220px;
