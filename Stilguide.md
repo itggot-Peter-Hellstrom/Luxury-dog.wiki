@@ -26,7 +26,7 @@ Färger:
 
 Text:
 Text färg på svart bakgrund är vit och text på ljus bakgrund ska vara svart.
-
+Valfri font som är tydlig.
 Footer:
 Footer ska vara svart. Endast finnas på de sider utan försäljning av varor.
-
+Bilder:
